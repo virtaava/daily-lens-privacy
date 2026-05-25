@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Daily Lens — Privacy Policy</title>
+<style>
+  :root {
+    --bg: #1a1f2e;
+    --surface: #252b3d;
+    --text: #ffffff;
+    --muted: #889;
+    --accent: #f4a261;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; padding: 2rem 1rem;
+    font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    background: var(--bg); color: var(--text);
+  }
+  .wrap { max-width: 720px; margin: 0 auto; }
+  h1 { font-size: 2rem; margin: 0 0 .25rem; color: var(--text); }
+  .subtitle { color: var(--muted); margin: 0 0 2rem; font-size: .95rem; }
+  h2 { font-size: 1.15rem; margin: 2rem 0 .5rem; color: var(--accent); }
+  p { color: var(--text); }
+  a { color: var(--accent); }
+  ul { padding-left: 1.25rem; }
+  li { margin: .25rem 0; }
+  .last-updated { color: var(--muted); margin-top: 3rem; font-size: .85rem; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<h1>Daily Lens — Privacy Policy</h1>
+<p class="subtitle">
+  How the Daily Lens mobile game (package <code>com.virtaava.dailylens</code>)
+  handles your data.
+</p>
+
+<h2>What we collect</h2>
+<p>
+  Daily Lens stores your puzzle progress (current day, current streak,
+  per-day win/loss + guess count) <strong>on your device only</strong>.
+  We do not have a server, do not have an account system, and do not
+  transmit your gameplay results anywhere.
+</p>
+
+<h2>Third-party SDKs</h2>
+<p>
+  The app uses two Google services that collect their own data subject
+  to Google's privacy policies:
+</p>
+<ul>
+  <li>
+    <strong>Google AdMob</strong> for rewarded hint videos and
+    interstitial ads (only when the "Remove Ads" purchase is not
+    active). AdMob may collect a Google Advertising ID and related
+    device identifiers to serve ads. See
+    <a href="https://policies.google.com/technologies/ads">Google's
+    ads policy</a>.
+    In the EU/UK/Switzerland and California, Daily Lens shows
+    Google's User Messaging Platform consent screen before any ad
+    loads, and AdMob is initialized only after consent is resolved.
+  </li>
+  <li>
+    <strong>Google Play Billing</strong> for the one-time "Remove Ads"
+    in-app purchase. Purchase tokens are handled by Google Play; the
+    app stores only a local "ads removed" flag after Google confirms
+    the purchase. See
+    <a href="https://play.google.com/about/play-terms/">Google Play's
+    terms</a>.
+  </li>
+</ul>
+
+<h2>Permissions</h2>
+<ul>
+  <li>
+    <strong>POST_NOTIFICATIONS</strong> (Android 13+) — only requested
+    if you opt in to the daily reminder from the in-app Settings
+    screen. The reminder is scheduled locally on your device by
+    Android's AlarmManager; nothing is sent over the network.
+  </li>
+  <li>
+    <strong>RECEIVE_BOOT_COMPLETED</strong> — used to re-arm the
+    daily reminder after a device reboot. Only fires if you have the
+    reminder enabled.
+  </li>
+  <li>
+    <strong>INTERNET</strong> — needed by AdMob to fetch ads and by
+    the share sheet to publish your result to the app you choose. No
+    other network activity.
+  </li>
+</ul>
+
+<h2>Sharing</h2>
+<p>
+  When you tap "Share" after winning a puzzle, Daily Lens hands the
+  Android system share sheet a small PNG and a text caption (e.g.
+  "Daily Lens Day 1  2/6 🟥🟩"). You choose which app receives it; we
+  don't see, store, or transmit any of it.
+</p>
+
+<h2>Children</h2>
+<p>
+  Daily Lens is rated for general audiences and is not directed at
+  children under 13. AdMob is configured for non-personalised ads
+  when the user's region or consent state requires it.
+</p>
+
+<h2>Removing your data</h2>
+<p>
+  Uninstalling the app removes everything stored locally — streak,
+  guess history, settings, and the "ads removed" flag. There is no
+  separate "delete my data" request because we never have it in the
+  first place.
+</p>
+
+<h2>Changes to this policy</h2>
+<p>
+  If we update this policy in a future app version, the new text will
+  appear at this URL with the date below updated. Continued use of
+  the app after that point indicates acceptance.
+</p>
+
+<h2>Contact</h2>
+<p>
+  Questions: <a href="mailto:virtaava@gmail.com">virtaava@gmail.com</a>.
+</p>
+
+<p class="last-updated">Last updated: 2026-05-25.</p>
+
+</div>
+</body>
+</html>
